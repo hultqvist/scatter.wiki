@@ -22,11 +22,6 @@ Files ending with `.post` become blog post and will be added to the feed accordi
 
 Directories with the same base name as page or post files contain additional files such as images or other downloadable content.
 
-# Source code, issues and contributions
-
-https://github.com/hultqvist/scatter
-
-
   [1]: https://code.google.com/p/markdownsharp/
   [2]: http://yuicompressor.codeplex.com/
   [3]: http://wiki.nginx.org/HttpGzipStaticModule
