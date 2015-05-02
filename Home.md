@@ -1,7 +1,5 @@
 Scatter is a static file generator for your blog.
 
-http://silentorbit.com/scatter/
-
 Features include
 
  * Markdown syntax for pages and blog posts using [MarkdownSharp][1]
